@@ -1,0 +1,11 @@
+# Minimum versions. The notebook prints the versions it ran with in its first cell.
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.2
+matplotlib>=3.7
+kagglehub
+sentence-transformers   # section 4.3; Google Colab already has it
+
+# Reported run (Google Colab, 6 December 2026): Python 3.13.18, numpy 2.4.6, pandas 2.2.3,
+# scikit-learn 1.6.1, matplotlib 3.10.0. Gradient-boosting results move slightly with the scikit-learn version (README).
